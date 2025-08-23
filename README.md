@@ -1,4 +1,4 @@
-# Trabalho-Pratico-OO
+# Sistema Clinica Medica
 
-## Componentes
-- João Vitor Vieira : 221022023;
+## Objetivo
+Desenvolver um sistema de gerenciamendo de pessoas e processos tendo como base o funcionamento de uma clinica medica bem como suas necessidades.
